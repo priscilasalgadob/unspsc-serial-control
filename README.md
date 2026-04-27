@@ -1,140 +1,98 @@
-<h1 align="center">Hi, I'm Priscila Salgado 👋</h1>
+# 🏷️ UNSPSC Serial Control Analysis Dashboard
 
-<p align="center">
-  <em>Data Analyst · Python Developer · BI Enthusiast</em>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/priscila-salgado-84914615b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:priscisb09@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+A **Microsoft Power BI** report analyzing all active UNSPSC (United Nations Standard Products and Services Code) codes within the company's system and how they are configured across **Physical Orgs** (warehouses) and **Drop Ship Orgs**. The dashboard surfaces serial control compliance gaps — identifying which product categories require serial tracking, which don't, and which are misconfigured.
 
 ---
 
-## 👩‍💻 About Me
+## 📋 Overview
 
-I'm a data analyst passionate about transforming raw data into clear, actionable insights. My work sits at the intersection of analytics and storytelling — whether that's building interactive dashboards, running large-scale exploratory analyses, or engineering data pipelines that surface meaningful patterns.
-
-I enjoy working with both structured and unstructured data, and I'm always looking for ways to make complex information accessible and visually compelling.
-
----
-
-## 🛠️ Tech Stack
-
-**Languages & Data Libraries**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-**Web Apps & Notebooks**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Business Intelligence**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-
-**Databases**
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CC2927?style=flat-square)
+| Detail | Description |
+|--------|-------------|
+| **Tool** | Microsoft Power BI |
+| **Data Scope** | All active UNSPSC codes in the company's ERP system |
+| **Key Dimensions** | Physical Orgs, Drop Ship Orgs, Serial Control (Yes / No / Mismatch) |
+| **Purpose** | Identify serial control misconfigurations and compliance gaps by product category |
 
 ---
 
-## 📂 Featured Projects
+## 🖼️ Dashboard Preview
 
-### 📈 Tech Stocks Analysis Dashboard
-> An interactive web dashboard built with **Python and Streamlit** for analyzing 5 years of historical stock data across AAPL, AMZN, GOOG, and MSFT.
+### Page 1 — Serial Control Summary Table
+Detailed table of all UNSPSC codes with their serial control breakdown: **% Yes Serial**, **% No Serial**, **% Mismatch**, and absolute quantities. KPI cards at the bottom show overall rates:
+- **1.08%** Mismatch rate
+- **89.30%** No Serial
+- **9.62%** Yes Serial
 
-**Key features:**
-- Closing price trends with interactive Plotly charts
-- 10, 20, and 50-day moving averages
-- Daily return (%) tracking and volatility visualization
-- Resampled prices by Monthly / Quarterly / Yearly frequency
-- Cross-stock correlation heatmap
+Includes a **searchable UNSPSC Description slicer** for filtering by product category.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-🔗 [View Project →](https://github.com/priscilasalgadob/stock-analysis-dashboard)
+![Serial Control Summary](unspsc1.png)
 
 ---
 
-### 📺 YouTube Data Analysis
-> A large-scale EDA project analyzing **~691K YouTube comments** and **~340K trending video records** from 10+ countries.
+### Page 2 — Serial Control by Drop Ship Orgs
+Stacked bar chart showing **% Yes Serial (green)**, **% No Serial (red)**, and **% Mismatch (grey)** for each UNSPSC description across **Drop Ship organizations**. Highlights which non-physical items are incorrectly flagged with serial control requirements.
 
-**Key features:**
-- Sentiment scoring on 691K comments using NLTK VADER
-- Word cloud generation for positive and negative comment segments
-- Emoji extraction and frequency ranking across 288K+ emoji instances
-- Engagement rate analysis (likes, dislikes, comments) by video category
-- Top trending channels by country
-- Punctuation patterns in video titles vs. view counts
-- Data export to SQLite via SQLAlchemy
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-85B57F?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-🔗 [View Project →](https://github.com/priscilasalgadob/youtube-data-analysis)
+![Drop Ship Orgs](unspsc2.png)
 
 ---
 
-### 🖥️ Power Servers — Shipment & Order Analysis
-> A **Power BI** business intelligence report covering 3 years of power server shipment and order data, with demand forecasting and serial control compliance tracking.
+### Page 3 — Serial Control by Physical Orgs
+Same breakdown for **Physical Orgs (warehouses)**, identifying which physical product categories have serial control configured correctly vs. those with gaps or mismatches.
 
-**Key features:**
-- 3-year historical trend of servers shipped vs. ordered
-- Period-over-period comparisons to measure fulfillment rates and identify gaps
-- Built-in Power BI forecasting for upcoming year demand projections
-- Serial control requirements comparison to validate shipment compliance
-- Interactive slicers and drill-through views for operational detail
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
-
-🔗 [View Project →](https://github.com/priscilasalgadob/power-servers-dashboard)
+![Physical Orgs](unspsc3.png)
 
 ---
 
-### 🏷️ UNSPSC Serial Control Analysis
-> A **Power BI** dashboard analyzing all active UNSPSC codes in the company's ERP system, tracking serial control configuration across **Physical Orgs** and **Drop Ship Orgs** to surface compliance gaps and misconfigurations.
+## 🔍 Key Analysis Points
 
-**Key features:**
-- Serial control breakdown (% Yes Serial, % No Serial, % Mismatch) per product category
-- Separate views for Physical Orgs (warehouses) vs. Drop Ship Orgs
-- Identifies non-physical items incorrectly assigned serial control requirements
-- Searchable UNSPSC slicer for drill-down analysis
-- KPI cards showing overall mismatch rate (1.08%), No Serial (89.30%), Yes Serial (9.62%)
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
-
-🔗 [View Project →](https://github.com/priscilasalgadob/unspsc-serial-control)
+| Metric | Insight |
+|--------|---------|
+| **% Yes Serial** | Products that require serial tracking — expected for physical/tangible items |
+| **% No Serial** | Products with no serial requirement configured |
+| **% Mismatch** | Products where serial control setup doesn't align with the expected org configuration — key compliance risk |
+| **Drop Ship vs. Physical** | Drop ship items are non-physical; serial control on these indicates a misconfiguration |
 
 ---
 
-## 📫 Get in Touch
+## 🛠️ Tools & Features Used
 
-I'm always open to connecting with other data professionals. Feel free to reach out!
+| Feature | Description |
+|---------|-------------|
+| **Power BI Desktop** | Report design and data modeling |
+| **DAX Measures** | Custom % calculations for Yes Serial, No Serial, and Mismatch rates |
+| **Stacked Bar Charts** | Visual comparison of serial control breakdown per UNSPSC category |
+| **Matrix / Table Visual** | Detailed view with sortable columns for all UNSPSC codes |
+| **KPI Cards** | High-level summary metrics at a glance |
+| **Search Slicer** | Searchable UNSPSC Description filter for drill-down analysis |
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/priscila-salgado-84914615b)
+---
+
+## 📁 Project Structure
+
+```
+unspsc-serial-control/
+│
+├── unspsc1.png      # Screenshot — Summary Table
+├── unspsc2.png      # Screenshot — Drop Ship Orgs
+├── unspsc3.png      # Screenshot — Physical Orgs
+└── README.md
+```
+
+> ⚠️ **Note:** The source `.pbix` file is not included in this repository as it contains proprietary company data.
+
+---
+
+## 📌 Key Insights
+
+- The overall **mismatch rate is 1.08%**, meaning a small but meaningful subset of UNSPSC codes have inconsistent serial control configurations
+- **Drop Ship Orgs** show certain product categories (e.g. ATM interface cards, isolation transformers) with notable mismatch rates up to **12%** — these are non-physical items incorrectly assigned serial control
+- **Physical Orgs** show higher serial control usage overall, with categories like network routers, switches, and server load balancers carrying significant mismatch rates
+- This analysis supports data quality and compliance initiatives in ERP/supply chain environments
+
+---
+
+## 👤 Author
+
+**Priscila Salgado**
 - 📧 priscisb09@gmail.com
-
----
-
-<p align="center"><em>Always learning. Alwa
+- 💼 [LinkedIn](https://www.linkedin.com/in/priscila-salgado-84914615b)
